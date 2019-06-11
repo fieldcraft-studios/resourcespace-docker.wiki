@@ -9,10 +9,11 @@
     3. `resourcespace/volumes/mysql`
 3. [`cd`](https://en.wikipedia.org/wiki/Cd_(command)) into `resourcespace`
 4. [`wget`](https://en.wikipedia.org/wiki/Wget) latest [Fieldcraft resourcespace-docker zipfile](https://github.com/fieldcraft-studios/resourcespace-docker/archive/master.zip)
-5. `unzip` then delete file, rename unzipped folder `resourcespace`
-6. `cd resourcespace`
-7. Create `.env` file, with contents from `.env ResourceSpace` from qnap Slack channel
-8. Run `docker-compose up -d` command
+5. `unzip` then delete file, 
+6. Rename unzipped folder `resourcespace`
+7. `cd resourcespace`
+8. Create `.env` file, with contents from `.env ResourceSpace` from qnap Slack channel
+9. Run `docker-compose up -d` command
 
 ## 2. Admin browser setup
 
