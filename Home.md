@@ -7,7 +7,7 @@
     1. `resourcespace/volumes/filestore`
     2. `resourcespace/volumes/include`
     3. `resourcespace/volumes/mysql`
-3. [`cd`](https://en.wikipedia.org/wiki/Cd_(command)) into `resourcespace`
+3. [`cd`](https://en.wikipedia.org/wiki/Cd_(command)) into `home/resourcespace`
 4. [`wget`](https://en.wikipedia.org/wiki/Wget) latest [Fieldcraft resourcespace-docker zipfile](https://github.com/fieldcraft-studios/resourcespace-docker/archive/master.zip)
 5. `unzip` then delete file, 
 6. Rename unzipped folder `resourcespace`
