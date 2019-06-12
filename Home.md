@@ -4,9 +4,9 @@
 
 1. [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) into the NAS box as [`admin`](https://en.wikipedia.org/wiki/Superuser).
 2. In the [`home directory`](https://en.wikipedia.org/wiki/Home_directory) (`/share/CACHEDEV2_DATA/home/` on the Hard Disk Drive array), create 3 folders:
-    1. `resourcespace/volumes/filestore`
-    2. `resourcespace/volumes/include`
-    3. `resourcespace/volumes/mysql`
+    1. `home/resourcespace/volumes/filestore`
+    2. `home/resourcespace/volumes/include`
+    3. `home/resourcespace/volumes/mysql`
 3. [`cd`](https://en.wikipedia.org/wiki/Cd_(command)) into `home/resourcespace`
 4. [`wget`](https://en.wikipedia.org/wiki/Wget) latest [Fieldcraft resourcespace-docker zipfile](https://github.com/fieldcraft-studios/resourcespace-docker/archive/master.zip)
 5. `unzip` then delete file, 
