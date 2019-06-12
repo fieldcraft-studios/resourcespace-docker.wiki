@@ -19,8 +19,9 @@
 
 1. Open browser at http://localhost:4880
 2. To find the Docker MySQL container IP address, run:  
-`docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id`
-3. Fill in remaining fields with details from `ownCloud & ResourceSpace login details` file in qnap Slack channel
+`docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id`  
+(to find the container name & id, run `docker ps`)
+3. Fill in remaining fields with details from `ownCloud & ResourceSpace details` file in qnap Slack channel
 4. Remove write access to `volumes/include` directory, by running command `chmod 755 include`
 
 **Problem:** `$baseurl` not being set in `volumes/include/config.default.php`, need to edit by hand to `http://localhost:4480` 
