@@ -11,7 +11,7 @@
 4. [`wget`](https://en.wikipedia.org/wiki/Wget) latest [Fieldcraft resourcespace-docker zipfile](https://github.com/fieldcraft-studios/resourcespace-docker/archive/master.zip)
 5. `unzip` then delete file, 
 6. Rename unzipped folder `resourcespace`
-7. `cd home/resourcespace/resourcespace`
+7. `cd` into `home/resourcespace/resourcespace`
 8. Create `.env` file, with contents from `.env ResourceSpace` from qnap Slack channel
 9. Run `docker-compose up -d` command
 
