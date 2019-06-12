@@ -18,10 +18,8 @@
 ## 2. Admin browser setup
 
 1. Open browser at http://localhost:4880
-2. To find the Docker MySQL container IP address, run:
-```
-`docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id`
-```
+2. To find the Docker MySQL container IP address, run:  
+`docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name_or_id`  
 (to find the container name & id, run `docker ps`)
 3. Fill in remaining fields with details from `ownCloud & ResourceSpace details` file in qnap Slack channel
 4. Remove write access to `volumes/include` directory, by running command `chmod 755 include`
