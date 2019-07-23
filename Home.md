@@ -12,4 +12,4 @@ This is a custom ResourceSpace installation, which means you need to use the com
 2. `cd` into this directory: `/share/CACHEDEV2_DATA/home/resourcespace/resourcespace/`
 3. `docker-compose start`
 
-Use `docker-comnpose --help` to list the commands available. You _shouldn’t_ need to do much administration, only in emergencies!
+Use `docker-compose --help` to list the commands available. You _shouldn’t_ need to do much administration, only in emergencies!
